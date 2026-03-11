@@ -1,0 +1,29 @@
+# Dependencias (Carpeta más pesada, se regenera con npm install)
+node_modules/
+
+# Archivos de compilación (Output)
+/dist
+/www
+/.angular
+/build
+
+# Logs de error
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno (¡Privacidad!)
+.env
+.env.prod
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de editores (Opcional)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
